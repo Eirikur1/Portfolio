@@ -175,9 +175,8 @@
 
 .line {
   grid-area: line;
-  height: 2px;
-  background: var(--color-red);
-  opacity: 0.55;
+  height: 0;
+  background: transparent;
 }
 
 [data-list-grid-view="grid"] .line {

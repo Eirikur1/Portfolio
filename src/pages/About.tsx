@@ -83,11 +83,6 @@ export default function About() {
               I&apos;m Eiríkur, a developer and designer based in Reykjavík. I
               make interfaces, identities, and interactive things on the web.
             </p>
-            <p className={styles.bio}>
-              Before web development, I ran Pizza Port and worked in
-              construction. That mix is why I care about things that look good
-              and actually work.
-            </p>
             <div className={styles.contactInfo}>
               <a href="mailto:Eirikurak@gmail.com" className={styles.contactDetail}>
                 Eirikurak@gmail.com
